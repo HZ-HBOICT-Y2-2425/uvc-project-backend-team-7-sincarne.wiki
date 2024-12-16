@@ -1,6 +1,6 @@
 # UserProfile
 
-## Authentication 
+## Authorization
 
 This microsoverives is protected using [auth0](https://auth0.com/) meaning that each requests requires a valid access token. 
 Sending any request without a token will result to login page being returned. 
@@ -279,6 +279,10 @@ Delete Recipe with given id.
 
 ---
 # NutriData
+
+## Authorization
+This API is public meaning all endpoints can be access freely without a need for authorization.
+
 
 ## Endpoints
 
